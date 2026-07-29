@@ -1,11 +1,11 @@
-// Arrow function to check odd or even
-const isOddOrEven = (num) => {
-    return 
-};
+function createMessage(name, age)
+{
+return `Hello ${name}! You are ${age} years old.`;
+}
 
-// Function to display the result
-function checkNumber() {
-    const number = Number(document.getElementById("number").value);
-
-    
+function displayMessage()
+{
+const name=document.getElementById("name").value;
+const age=document.getElementById("age").value;
+document.getElementById("result").textContent=createMessage(name,age);
 }
