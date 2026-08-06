@@ -1,10 +1,11 @@
-const isOddOrEven = (num) => {
-    return (num % 2 === 0) ? "Even" : "Odd";
-};
+function createMessage(name, age)
+{
+return `Hello ${name}! You are ${age} years old.`;
+}
 
-console.assert(isOddOrEven(10) === "Even", "Test Case 1 Failed");
-console.assert(isOddOrEven(7) === "Odd", "Test Case 2 Failed");
-console.assert(isOddOrEven(0) === "Even", "Test Case 3 Failed");
-console.assert(isOddOrEven(19) === "Odd", "Test Case 4 Failed");
-
-console.log("All test cases passed!");
+function displayMessage()
+{
+const name=document.getElementById("name").value;
+const age=document.getElementById("age").value;
+document.getElementById("result").textContent=createMessage(name,age);
+}
